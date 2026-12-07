@@ -1,4 +1,5 @@
 export { WaterTaxDashboardView } from "./views/WaterTaxDashboardView";
+export { MyPropertiesView } from "./views/MyPropertiesView";
 export { HeroBanner } from "./components/HeroBanner";
 export { QuickStatsCard } from "./components/QuickStatsCard";
 export { NotificationsCard } from "./components/NotificationsCard";
@@ -9,3 +10,4 @@ export { WaterCommunityBanner } from "./components/WaterCommunityBanner";
 export { PaymentsCard } from "./components/PaymentsCard";
 export { RecentActivityCard } from "./components/RecentActivityCard";
 export { HeaderInfoStrip } from "./components/HeaderInfoStrip";
+export * from "./components/properties";

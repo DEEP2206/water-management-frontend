@@ -1,0 +1,96 @@
+{
+  "screenName": "my-properties",
+  "screenTitle": "My Properties",
+  "breadcrumb": [
+    { "label": "Dashboard", "href": "/dashboard" },
+    { "label": "My Properties", "href": "/properties", "current": true }
+  ],
+  "pageHeader": {
+    "title": "My Properties",
+    "subtitle": "Manage your properties and view water connection details. You can add new properties or update existing information.",
+    "actionButton": "+ Add New Property"
+  },
+  "kpiStats": {
+    "totalProperties": {
+      "count": 3,
+      "label": "Total Properties",
+      "subtext": "Registered properties"
+    },
+    "propertiesWithConnection": {
+      "count": 1,
+      "label": "Properties with Connection",
+      "subtext": "Active connections"
+    },
+    "propertiesWithoutConnection": {
+      "count": 2,
+      "label": "Properties without Connection",
+      "subtext": "Need water connection"
+    }
+  },
+  "filters": {
+    "searchPlaceholder": "Search by property number, address or area...",
+    "propertyTypes": [
+      { "label": "All Property Types", "value": "ALL" },
+      { "label": "Residential", "value": "Residential" },
+      { "label": "Commercial", "value": "Commercial" },
+      { "label": "Industrial", "value": "Industrial" }
+    ],
+    "connectionStatuses": [
+      { "label": "All Connection Status", "value": "ALL" },
+      { "label": "Connection Available", "value": "AVAILABLE" },
+      { "label": "No Connection", "value": "NO_CONNECTION" },
+      { "label": "Verification Pending", "value": "VERIFICATION_PENDING" }
+    ],
+    "sortOptions": [
+      { "label": "Sort by Newest First", "value": "NEWEST" },
+      { "label": "Sort by Oldest First", "value": "OLDEST" },
+      { "label": "Sort by Property ID", "value": "ID" }
+    ]
+  },
+  "propertySummary": {
+    "title": "Property Summary",
+    "connectedCount": 1,
+    "totalCount": 3,
+    "metrics": [
+      { "label": "With Connection", "value": 1, "color": "#10B981" },
+      { "label": "Pending Connection", "value": 2, "color": "#F59E0B" },
+      { "label": "Total Properties", "value": 3, "color": "#1E293B" }
+    ]
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "items": [
+      {
+        "id": "act-add-property",
+        "title": "Add New Property",
+        "description": "Register a new property with the corporation",
+        "icon": "target"
+      },
+      {
+        "id": "act-check-conn",
+        "title": "Check Water Connection",
+        "description": "Verify if your property has an existing connection",
+        "icon": "search"
+      },
+      {
+        "id": "act-apply-conn",
+        "title": "Apply for New Connection",
+        "description": "Start the water connection application process",
+        "icon": "file-text"
+      }
+    ]
+  },
+  "importantInformation": {
+    "title": "Important Information",
+    "heading": "Have a new property?",
+    "description": "Make sure to add your property details before applying for water connection or meter services."
+  },
+  "pagination": {
+    "currentPage": 1,
+    "totalPages": 1,
+    "totalItems": 3,
+    "startItem": 1,
+    "endItem": 3
+  }
+}
+
